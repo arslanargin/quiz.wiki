@@ -1,0 +1,2 @@
+Welcome to the quiz wiki!
+This game is mainly about provinces and territories of Canada. You can test your geography knowledge with this test. There are twenty questions. Firstly, player types Hi and then he receives a reply. After that the player types PLAY. Then the questions start to appear. You give your answer, if the answer is correct you can skip to the next question and if it is false you can try another answer. After each question, player is asked if he/she wants to continue to play the game or quit. 
